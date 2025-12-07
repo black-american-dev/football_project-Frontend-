@@ -1,0 +1,396 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.head {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+}
+.logo {
+    display: flex;
+    justify-content: center;
+
+}
+.logo :hover {
+    cursor: pointer;
+    transform: scale(1.03);
+}
+.lange {
+    display: flex;
+    gap: 10px;
+}
+.vl {
+    border-left: 2px solid #ffffff;
+    height: 40px;
+}
+.jid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    height: 85vh;
+
+}
+.butn {
+    width: 360px;
+    height: 63px;
+    border-radius: 12px;
+    border: 2px solid #000000;
+    background-color: #0b9341;
+    font-size: x-large;
+    color: white;
+    padding: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+
+.butn:hover {
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    transform: scale(1.03);
+}
+
+.butn:hover {
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    transform: scale(1.03);
+}
+#can {
+    margin-right: 20px;
+}
+#can:hover {
+    cursor: pointer;
+    text-decoration: underline;
+    color: #0b9341;
+}
+#can2 {
+    margin-left: 120px;
+}
+#can2:hover {
+    cursor: pointer;
+    text-decoration: underline;
+    color: #0b9341;
+}
+.welcoming {
+    font-size: 64px;
+    font-weight: 800;
+}
+.jid2 {
+    max-width: 500px;
+    padding: 20px;
+    text-align: center;
+    line-height: 20px;
+}
+.line {
+    width: 43%;
+    height: .0625rem;
+    background-color: #a8a8b1;
+    margin: 10px;
+}
+hr {
+    color: #a8a8b1;
+}
+.or {
+    color: #a8a8b1;
+    display: flex;
+    align-items: center;
+    margin-top: 1rem;
+    margin-right: 0px;
+    margin-bottom: 1rem;
+    margin-left: 0px;
+}
+#email {
+    width: 350px;
+    height: 50px;
+    border-radius: 12px;
+    border: 2px solid #000000;
+    font-size: medium;
+    background-color: #1b1a1b;
+    color: white;
+    padding: 10px;
+}
+#email::placeholder {
+    margin-left: 10px;
+}
+#email:hover {
+    cursor: pointer;
+    box-shadow: 0 0 10px rgb(11, 147, 65);
+    transform: scale(1.03);
+}
+.sm {
+    text-align: center;
+    font-size: x-small;
+}
+.sm a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+.btn2 {
+    width: 350px;
+    height: 53px;
+    border-radius: 12px;
+    font-size: x-large;
+    color: #ffff;
+    background-color: #000000;
+    border: 2px solid #1b1a1b;
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+}
+.btn2:hover {
+    cursor: pointer;
+    box-shadow: 0 0 10px rgb(11, 147, 65);
+    transform: scale(1.03);
+}
+.sm-logo{
+    height: 25px;
+}
+.sm {
+    font-size: 12px;
+
+}
+.lnk {
+    color: #3e31fa;
+}
+.lnk:hover {
+    text-decoration: underline;
+    color: #5b50ef;
+}
+.adel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+    background-color: #1b1a1b;
+}
+.logo2 {
+    display: flex;
+    height: 30px;
+}
+.ri {
+    display: flex;
+    align-items: center;
+    font-size: xx-small;
+    color: #a8a8b1;
+}
+.lange2 {
+    display: flex;
+    align-items: center;
+    margin: 10px;
+}
+.lonley {
+    font-size: 12px;
+    color: #a8a8b1;
+}
+.lonley:hover {
+    color: #3e31fa;
+    text-decoration: underline;
+} 
+.point {
+    margin: 5px;
+    width: 5px;
+    background-color: white;
+    height: 5px;
+    border-radius: 50%;
+}
+a {
+    text-decoration: none;
+}
+#idk:hover {
+    transform: scale(1.03);
+    cursor: pointer;
+}
+
+
+.radio-inputs {
+    position: relative;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 0.5rem;
+    background-color: #000000;
+    box-sizing: border-box;
+    box-shadow: 0 0 0px 1px rgba(0, 0, 0, 0.06);
+    padding: 0.25rem;
+    width: 100px;
+    font-size: 14px;
+}
+
+.radio-inputs .radio {
+    flex: 1 1 auto;
+    text-align: center;
+}
+
+.radio-inputs .radio input {
+    display: none;
+}
+
+.radio-inputs .radio .name {
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+    border: none;
+    padding: .5rem 0;
+    color: #0b9341;
+    transition: all .15s ease-in-out;
+}
+
+.radio-inputs .radio input:checked + .name {
+    background-color: #0b9341;
+    font-weight: 600;
+    color: #1b1a1b;
+}
+
+
+
+
+
+/* From Uiverse.io by Yaya12085 */ 
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #000000;
+    border-radius: 20px;
+    position: relative;
+    width: 400px;
+}
+  .title {
+    font-size: 64px;
+    color: #ffffff;
+    font-weight: 800;
+    letter-spacing: -1px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 30px;
+  }
+  
+  .title::before,.title::after {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    left: 0px;
+    background-color: #0b9341;
+  }
+  
+  .title::before {
+    margin-left: 40px;
+    width: 18px;
+    height: 18px;
+    background-color: #0b9341;
+  }
+  
+  .title::after {
+    margin-left: 40px;
+    width: 18px;
+    height: 18px;
+    animation: pulse 1s linear infinite;
+  }
+  
+  .message, .signin {
+    color: rgba(88, 87, 87, 0.822);
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .signin {
+    text-align: center;
+  }
+  
+  .signin a {
+    color: #0b9341;
+  }
+  
+  .signin a:hover {
+    text-decoration: underline #0b9341;
+  }
+  
+  .flex {
+    display: flex;
+    width: 100%;
+    gap: 60px;
+  }
+  
+  .form label {
+    position: relative;
+  }
+  
+  .form label .input {
+    width: 100%;
+    height: 30px;
+    padding: 10px 10px 20px 10px;
+    outline: 0;
+    color: #ffffff;
+    background-color: #1b1a1b;
+    border: 1px solid rgba(105, 105, 105, 0.397);
+    border-radius: 10px;
+  }
+  
+  .form label .input + span {
+    position: absolute;
+    left: 10px;
+    top: 15px;
+    color: grey;
+    font-size: 0.9em;
+    cursor: text;
+    transition: 0.3s ease;
+  }
+  
+  .form label .input:placeholder-shown + span {
+    top: 15px;
+    font-size: 0.9em;
+  }
+  
+  .form label .input:focus + span,.form label .input:valid + span {
+    top: 30px;
+    font-size: 0.7em;
+    font-weight: 600;
+  }
+  
+  .form label .input:valid + span {
+    color: green;
+  }
+  
+  .submit {
+    width: 424px;
+    height: 63px;
+    border-radius: 12px;
+    border: 2px solid #000000;
+    background-color: #0b9341;
+    font-size: x-large;
+    color: white;
+    padding: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .submit:hover {
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    transform: scale(1.03);
+}
+  
+  @keyframes pulse {
+    from {
+      transform: scale(0.9);
+      opacity: 1;
+    }
+  
+    to {
+      transform: scale(1.8);
+      opacity: 0;
+    }
+  }
